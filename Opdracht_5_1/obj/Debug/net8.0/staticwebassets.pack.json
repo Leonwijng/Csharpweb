@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "/workspaces/Csharpweb/Opdracht_5_1/wwwroot/css/site.css",
+      "PackagePath": "staticwebassets/css/site.css"
+    },
+    {
+      "Id": "/workspaces/Csharpweb/Opdracht_5_1/wwwroot/images/Armour.jpg",
+      "PackagePath": "staticwebassets/images/Armour.jpg"
+    },
+    {
+      "Id": "/workspaces/Csharpweb/Opdracht_5_1/wwwroot/images/Baltica.jpg",
+      "PackagePath": "staticwebassets/images/Baltica.jpg"
+    },
+    {
+      "Id": "/workspaces/Csharpweb/Opdracht_5_1/wwwroot/images/Bari.jpg",
+      "PackagePath": "staticwebassets/images/Bari.jpg"
+    },
+    {
+      "Id": "/workspaces/Csharpweb/Opdracht_5_1/wwwroot/images/Canada.jpg",
+      "PackagePath": "staticwebassets/images/Canada.jpg"
+    },
+    {
+      "Id": "/workspaces/Csharpweb/Opdracht_5_1/wwwroot/images/Colorado.jpg",
+      "PackagePath": "staticwebassets/images/Colorado.jpg"
+    },
+    {
+      "Id": "/workspaces/Csharpweb/Opdracht_5_1/wwwroot/images/Hawaii.jpg",
+      "PackagePath": "staticwebassets/images/Hawaii.jpg"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.Opdracht_5_1.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.build.Opdracht_5_1.props",
+      "PackagePath": "build\\Opdracht_5_1.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildMultiTargeting.Opdracht_5_1.props",
+      "PackagePath": "buildMultiTargeting\\Opdracht_5_1.props"
+    },
+    {
+      "Id": "obj/Debug/net8.0/staticwebassets/msbuild.buildTransitive.Opdracht_5_1.props",
+      "PackagePath": "buildTransitive\\Opdracht_5_1.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

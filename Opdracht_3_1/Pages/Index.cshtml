@@ -1,0 +1,30 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Welkom bij Lekker Zitten";
+}
+<h1>Welkom bij Lekker Zitten</h1>
+
+@if (!string.IsNullOrWhiteSpace(Model.Bevestiging))
+{
+  <div class="bevestiging">
+    <h3>Beste @Model.klant</h3>
+    <p>De bestelling van bank @Model.naam is in behandeling genomen</p>
+    <p>het berorgadres is:</p>
+    <p>@Model.adres</p>
+    <p>@Model.woonplaats</p>
+    <p><strong>Besteldatum:</strong> @DateTime.Now.ToString("dd-MM-yyyy")</p>
+    <p><strong>verwachte leverdatum:</strong> @DateTime.Now.AddDays(42).ToString("dd-MM-yyyy")</p>
+  </div>
+}
+
+<div class="grid">
+@foreach (var bank in Model.Banken)
+{
+  <div class="card">
+    <img src="/images/@bank.Afbeelding" alt="@bank.Naam" />
+    <h3>@bank.Naam</h3>
+    <a class="btn" asp-page="./Bestel" asp-route-naam="@bank.Naam">Bekijk</a>
+  </div>
+}
+</div>

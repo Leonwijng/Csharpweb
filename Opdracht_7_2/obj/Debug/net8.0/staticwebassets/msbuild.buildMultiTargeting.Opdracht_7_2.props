@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/Opdracht_7_2.props" />
+</Project>

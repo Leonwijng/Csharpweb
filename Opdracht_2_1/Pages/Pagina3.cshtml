@@ -1,0 +1,10 @@
+@page
+@model Pagina3Model
+@{
+    ViewData["Title"] = "Optelling";
+}
+<h1>Optelling</h1>
+<p>Eerste getal: <strong>@Model.A</strong></p>
+<p>Tweede getal: <strong>@Model.B</strong></p>
+<h2>Uitkomst: @Model.A + @Model.B = <strong>@(Model.A + Model.B)</strong></h2>
+<p><a class="btn" asp-page="./Index">Terug naar home</a></p>

@@ -1,0 +1,53 @@
+@page
+@model BestelModel
+@{
+    ViewData["Title"] = "Je hebt de volgende keuze gemaakt";
+}
+
+@if (Model.GeselecteerdeBank is null)
+{
+    <p class="small">Geen geldige bank geselecteerd.</p>
+    <p><a class="btn" asp-page="./Index">Terug</a></p>
+}
+else
+{
+  <h1>Je hebt de volgende keuze gemaakt</h1>
+  
+  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-bottom: 30px;">
+    <div>
+      <p><strong>Naam:</strong></p>
+      <p>@Model.GeselecteerdeBank.Naam</p>
+      
+      <p style="margin-top: 15px;"><strong>Type:</strong></p>
+      <p>@Model.GeselecteerdeBank.Type</p>
+      
+      <p style="margin-top: 15px;"><strong>Beschrijving:</strong></p>
+      <p>@Model.GeselecteerdeBank.Beschrijving</p>
+      
+      <p style="margin-top: 15px;"><strong>Prijs:</strong></p>
+      <p>@Model.GeselecteerdeBank.Prijs</p>
+    </div>
+    <div>
+      <img src="/images/@Model.GeselecteerdeBank.Afbeelding" alt="@Model.GeselecteerdeBank.Naam" style="width: 100%; border-radius: 8px;" />
+    </div>
+  </div>
+
+  <h2 style="font-size: 1.5rem; font-weight: 400; margin: 30px 0 20px 0;">Vul jouw gegevens in om te bestellen</h2>
+
+  <form method="post">
+    <input type="hidden" name="naam" value="@Model.GeselecteerdeBank.Naam" />
+    <div>
+      <label>naam:</label>
+      <input name="klant" required />
+    </div>
+    <div>
+      <label>adres:</label>
+      <input name="adres" required />
+    </div>
+    <div>
+      <label>woonplaats:</label>
+      <input name="woonplaats" required />
+    </div>
+    <button class="btn" type="submit">Bestel</button>
+  </form>
+}

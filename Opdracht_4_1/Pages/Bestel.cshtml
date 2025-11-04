@@ -1,0 +1,30 @@
+@page
+@model BestelModel
+@{
+    ViewData["Title"] = "Bestellen (Session)";
+}
+<h1>Bestellen</h1>
+
+@if (Model.GeselecteerdeBank is null)
+{
+    <p class="small">Geen geldige bank geselecteerd.</p>
+    <p><a class="btn" asp-page="./Index">Terug</a></p>
+}
+else
+{
+  <div class="card">
+    <img src="/images/@Model.GeselecteerdeBank.Afbeelding" alt="@Model.GeselecteerdeBank.Naam" style="width: 100%; max-width: 400px; height: auto; border-radius: 8px; margin-bottom: 10px;" />
+    <h3>@Model.GeselecteerdeBank.Naam</h3>
+    <p class="small">@Model.GeselecteerdeBank.Type</p>
+    <p>@Model.GeselecteerdeBank.Beschrijving</p>
+    <p><strong>€ @Model.GeselecteerdeBank.Prijs</strong></p>
+  </div>
+
+  <form method="post">
+    <input type="hidden" name="naam" value="@Model.GeselecteerdeBank.Naam" />
+    <div><label>Naam</label><br/><input name="klant" required /></div>
+    <div><label>Adres</label><br/><input name="adres" required /></div>
+    <div><label>Woonplaats</label><br/><input name="woonplaats" required /></div>
+    <button class="btn" type="submit">Bestel</button>
+  </form>
+}

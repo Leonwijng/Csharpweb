@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "dtEux917DoafssX1LSlgJC22DJc9cszzxQpUTRhsyaQ=",
+  "Source": "Opdracht_2_1",
+  "BasePath": "_content/Opdracht_2_1",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Opdracht_2_1/wwwroot",
+      "Source": "Opdracht_2_1",
+      "ContentRoot": "/workspaces/Csharpweb/Opdracht_2_1/wwwroot/",
+      "BasePath": "_content/Opdracht_2_1",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/workspaces/Csharpweb/Opdracht_2_1/wwwroot/css/site.css",
+      "SourceId": "Opdracht_2_1",
+      "SourceType": "Discovered",
+      "ContentRoot": "/workspaces/Csharpweb/Opdracht_2_1/wwwroot/",
+      "BasePath": "_content/Opdracht_2_1",
+      "RelativePath": "css/site.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/css/site.css"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+@page
+@model Pagina2Model
+@{
+    ViewData["Title"] = "Tweede getal kiezen";
+}
+<h1>Tweede getal kiezen</h1>
+<p>Eerste getal: <strong>@Model.A</strong></p>
+<p>Kies nu een tweede getal (3, 5, 8 of 10):</p>
+
+<ul class="grid">
+@foreach (var b in new int[] {3,5,8,10})
+{
+  <li><a class="btn" asp-page="./Pagina3" asp-route-a="@Model.A" asp-route-b="@b">@b</a></li>
+}
+</ul>
+
+<p><a class="btn" asp-page="./Index">Terug naar home</a></p>

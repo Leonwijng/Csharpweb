@@ -1,0 +1,31 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Bank bestellen – Session";
+}
+<h1>Bank bestellen (met Session)</h1>
+
+<div class="grid">
+@foreach (var bank in Model.Banken)
+{
+  <div class="card">
+    <img src="/images/@bank.Afbeelding" alt="@bank.Naam" style="width: 100%; height: 200px; object-fit: cover; border-radius: 8px; margin-bottom: 10px;" />
+    <h3>@bank.Naam</h3>
+    <p class="small">@bank.Type</p>
+    <p>@bank.Beschrijving</p>
+    <p><strong>€ @bank.Prijs</strong></p>
+    <a class="btn" asp-page="./Bestel" asp-route-naam="@bank.Naam">Bestel</a>
+  </div>
+}
+</div>
+
+@if (Model.Bestelling is not null)
+{
+  <div class="card">
+    <h3>Bestelbevestiging</h3>
+    <p>Bank: <strong>@Model.Bestelling.Bank</strong></p>
+    <p>Naam: @Model.Bestelling.Klant</p>
+    <p>Adres: @Model.Bestelling.Adres</p>
+    <p>Woonplaats: @Model.Bestelling.Woonplaats</p>
+  </div>
+}

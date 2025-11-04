@@ -1,0 +1,34 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Jouw Gegevens";
+}
+
+<h1>Jouw gegevens</h1>
+
+<p>Klik op een link hieronder om gegevens door te geven via de URL (query parameters):</p>
+
+<ul>
+  <li><a asp-page="./Index" asp-route-naam="Leon van Wijngaarden">Mijn naam</a></li>
+  <li><a asp-page="./Index" asp-route-studentnummer="102827">Mijn studentnummer</a></li>
+  <li><a asp-page="./Index" asp-route-leeftijd="20">Mijn leeftijd</a></li>
+</ul>
+
+<div class="card">
+  @if (!string.IsNullOrWhiteSpace(Model.Naam))
+  {
+      <p>Hoi <strong>@Model.Naam</strong>!</p>
+  }
+  else if (Model.StudentNummer.HasValue)
+  {
+      <p>Je studentnummer is <strong>@Model.StudentNummer</strong>.</p>
+  }
+  else if (Model.Leeftijd.HasValue)
+  {
+      <p>Je bent <strong>@Model.Leeftijd</strong> jaar oud.</p>
+  }
+  else
+  {
+      <p class="small">Nog niets meegestuurd. Gebruik de linkjes hierboven.</p>
+  }
+</div>
